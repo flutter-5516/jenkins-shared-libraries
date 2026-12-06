@@ -1,6 +1,3 @@
-
-#!/usr/bin/env groovy
-
 /**
  * Update Kubernetes manifests with new image tags
  */
